@@ -311,6 +311,7 @@ p, h1, h2, h3, h4, h5, h6 {
 
     main {
       min-width: 768px;
+      margin: 10.875rem auto;
     }
       .profile {
       max-width: 612px;
@@ -434,6 +435,7 @@ p, h1, h2, h3, h4, h5, h6 {
     grid-template-rows: repeat(2, 32.5rem);
     gap: 32px;
     max-width: 1116px;
+        margin: 15.75rem auto;
     }
 
     .profile {
