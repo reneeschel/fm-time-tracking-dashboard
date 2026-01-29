@@ -1,0 +1,561 @@
+/* rubik-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/rubik-v31-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/rubik-v31-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/rubik-v31-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* root */
+
+:root {
+
+/* Primary */
+--clr-purple-600: hsl(246, 80%, 60%);
+--clr-orange-300-work: hsl(15, 100%, 70%);
+--clr-blue-300-play: hsl(195, 74%, 62%);
+--clr-pink-400-study: hsl(348, 100%, 68%);
+--clr-green-400-exercise: hsl(145, 58%, 55%);
+--clr-purple-700-social: hsl(264, 64%, 52%);
+--clr-yellow-300-selfcare: hsl(43, 84%, 65%);
+--clr-white: hsl(0, 0%, 100%);
+
+/* Neutral */
+--clr-navy-950: hsl(226, 43%, 10%);
+--clr-navy-900: hsl(235, 46%, 20%);
+--clr-purple-500: hsl(235, 45%, 61%);
+--clr-navy-200: hsl(236, 100%, 87%);
+}
+
+/* reset */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+ /* General Styles */
+
+    body {
+        font-family: "Rubik", sans-serif;
+        font-size: 0.9375rem;
+        font-weight: 400 ;
+        background-color: var(--clr-navy-950);
+        color: var(--clr-white);
+
+    }
+
+    main {
+        /* display: grid;
+         row-gap: 1.5rem; */
+         /* padding-inline: 24px; */
+        margin: 81px auto;
+        max-width: 379px;
+        
+        
+
+    }
+
+    .profile {
+        background-color: var(--clr-navy-900);
+        min-width: 327px;
+        margin:0 auto;
+        border-radius: 15px;    
+
+    }
+
+
+    .profile__container {
+        background-color: var(--clr-purple-600);
+        border-radius: 15px;
+        padding: 2rem;
+        display:flex;
+        gap: 1.3rem;
+
+    }
+
+    .profile__details {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+ 
+    .profile img {
+        width: 4.3rem;
+        height: 4.3rem;
+        border: 3.5px solid var(--clr-white);
+        border-radius: 50%;
+
+    }
+
+    .options {
+        padding: 1.5rem 2rem;
+        display: flex;
+        flex-direction:row;
+        justify-content: space-between;
+        color: var(--clr-purple-500);
+        font-size: 1.125rem;
+        margin-block-end: 24px;
+
+    }
+
+    .daily:hover, .weekly:hover, .monthly:hover {
+      color: var(--clr-white);
+      cursor:pointer;
+
+    }
+
+      .daily.is-active, .weekly.is-active, .monthly.is-active {
+      color: var(--clr-white);
+      cursor:pointer;
+
+    }
+
+    .profile__label {
+        color: var(--clr-navy-200);
+    }
+
+    .profile__name {
+        font-size: 1.5rem;
+        font-weight: 300;
+    }
+
+    .container {
+        min-width: 327px;
+        border-radius: 15px;    
+        position: relative;
+        z-index: 3;
+        overflow: hidden;
+        
+    }
+
+  .cards-container {
+    display:grid;
+       row-gap: 1.5rem;
+    min-width: 327px;
+    margin: 0 auto;
+  }
+            
+    .work-container {
+      background-color: var(--clr-orange-300-work);
+
+    }
+
+    .play-container {
+      background-color: var(--clr-blue-300-play);
+
+    }
+
+     .study-container {
+      background-color: var(--clr-pink-400-study);
+
+    }
+
+     .exercise-container {
+      background-color: var(--clr-green-400-exercise);
+
+    }
+
+     .social-container {
+      background-color: var(--clr-purple-700-social);
+
+    }
+
+     .selfcare-container {
+      background-color: var(--clr-yellow-300-selfcare);
+
+    }
+
+
+    .work-image, .study-image { 
+      transform: translate(230px, -10px); 
+
+    }
+
+    .play-image {
+      transform: translate(225px, -4px); 
+    }
+
+    .exercise-image {
+      transform: translate(230px, 1px); 
+    }
+
+    .social-image {
+      transform: translate(237px, -13px); 
+    }
+
+    .selfcare-image {
+      transform: translate(245px, -10px); 
+    }
+
+
+     .card__container {
+        background-color: var(--clr-navy-900);
+        border-radius: 15px;
+        padding: 2rem;
+        position: relative;
+        z-index: 10;
+    }
+
+
+    .work__container {
+      margin-block-start: -40px;
+    }
+
+    .play__container {
+      margin-block-start: -37px;
+    }
+
+    .study__container {
+      margin-block-start: -39px;
+    }
+
+    .exercise__container {
+      margin-block-start: -15px;
+    }
+
+    .social__container {
+      margin-block-start: -60px;
+    }
+
+    .selfcare__container {
+      margin-block-start: -28px;
+    }
+
+    .card {
+      display: grid;
+      align-items: center;
+      row-gap: 0.4rem;
+  
+    }
+
+
+  .card__type {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 1.125rem;
+    font-weight: 500;
+  }
+
+  .card__ellipsis {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self:end;
+    
+  }
+
+  .card__hours {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 2rem;
+    font-weight: 300;
+  }
+
+  .card__total {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self:end;
+    color: var(--clr-navy-200);
+  }
+
+  /* Media Queries */
+
+  /* Tablet */
+
+  @media screen and (min-width: 48em) {
+
+    main {
+      min-width: 768px;
+    }
+      .profile {
+      max-width: 612px;
+  }
+
+  .cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 188px);;
+    gap: 24px;
+    max-width: 612px;
+    
+  }
+
+  .card__container {
+    padding: 1.5rem;
+
+  }
+
+  .container {
+    min-width:188px;
+  }
+
+  .options {
+  padding-inline: 165px;
+  }
+
+   .card {
+      display: grid;
+      grid-template-columns: 5.625rem auto;
+  
+    }
+
+  .work__container {
+    grid-column: 1;
+    grid-row: 1;
+    margin-block-start: -45px;
+  }
+
+  .play__container {
+    grid-column: 2;
+    grid-row: 1;
+    margin-block-start: -43px;
+  }
+  
+  .study__container {
+    grid-column: 3;
+    grid-row: 1;
+    margin-block-start: -45px;
+  }
+ 
+  .exercise__container {
+    grid-column: 1;
+    grid-row: 2;
+    margin-block-start: -20px;
+    
+  }
+
+  .social__container {
+    grid-column: 2;
+    grid-row: 2;
+    margin-block-start: -65px;
+  }
+
+  .selfcare__container {
+    grid-column: 3;
+    grid-row: 2;
+    margin-block-start: -32px;
+  }
+
+ .work-image {
+  transform: translate(110px, -18px) scale(0.75);
+ }
+
+ .play-image {
+  transform: translate(105px, -12px) scale(0.75);
+ }
+
+.study-image{
+ transform: translate(108px, -12px) scale(0.75);
+}
+
+  .exercise-image {
+   transform: translate(105px, -7px) scale(0.75);  
+  }
+
+  .social-image {
+   transform: translate(105px, -22px) scale(0.75);
+  }
+
+  .selfcare-image {
+  transform: translate(120px, -15px) scale(0.70);
+  }
+
+  .card__ellipsis {
+    transform: scale(0.70);
+    grid-column: 3;
+  }
+
+  .card__hours {
+  grid-column: 1 / span2;
+  font-size: 3.5rem;
+  padding-block-start: 10px;
+ } 
+
+ .card__total {
+  grid-column: 1 / span2;
+  grid-row: 3;
+  justify-self: start ;
+  
+}
+
+}
+
+/* Desktop */
+
+@media screen and (min-width: 90em) {
+
+  main {
+    display: grid;
+    grid-template-columns: repeat(4, 255px);
+    grid-template-rows: repeat(2, 32.5rem);
+    gap: 32px;
+    max-width: 1116px;
+    }
+
+    .profile {
+      min-width: 255px;
+      max-width: 255px;
+      margin: 0 auto;
+    }
+
+    .profile__container {
+      flex-direction: column;
+    }
+
+      .cards-container {
+      display: grid;
+      grid-template-columns: unset;
+      gap: 2rem;
+
+  }
+
+    .card__container {
+      padding:2rem;
+    }
+
+    .container {
+      min-width: 255px;
+    }
+
+    .card__hours {
+    padding-block-start: 18px;
+    }
+
+    .options {
+      flex-direction: column;
+      padding-inline: 24px;
+    }
+
+    .work-container {
+      grid-column:1;
+ 
+    }
+
+     .play-container {
+       grid-column: 2;
+    }
+    
+    .study-container {
+      grid-column: 3;
+    }
+    
+    .profile__name {
+      font-size: 2.5rem;
+    }
+
+
+  .profile img {
+    width: 5.4rem;
+    height: 5.4rem;      
+    margin-block-end: 15px;
+  }
+
+  .profile__details {
+    padding-block-end: 60px;
+  }
+
+  .options {
+    gap: 1.3125rem;
+    padding-inline: 32px;
+    margin-block-end: 12px;
+  }
+
+    .card__ellipsis {
+    transform: scale(1);
+
+  }
+
+   .work-image {
+  transform: translate(162px, -10px) scale(1);
+ }
+
+ .play-image {
+  transform: translate(157px, -12px) scale(1);
+ }
+
+.study-image{
+ transform: translate(155px, -12px) scale(1);
+}
+
+  .exercise-image {
+   transform: translate(160px, -3px) scale(1);  
+  }
+
+  .social-image {
+   transform: translate(162px, -20px) scale(1);
+  }
+
+  .selfcare-image {
+  transform: translate(170px, -15px) scale(1);
+  }
+
+   .work__container {
+    margin-block-start: -33px;
+  }
+
+  .play__container {
+    margin-block-start: -30px;
+  }
+
+  .study__container {
+    margin-block-start: -30px;
+  }
+
+  .exercise__container {
+    margin-block-start: -8px;
+  }
+  
+  .social__container {
+    margin-block-start: -52px;
+  }
+  .selfcare__container {
+    margin-block-start: -20px;
+  }
+
+
+
+}

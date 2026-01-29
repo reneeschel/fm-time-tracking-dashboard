@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<main>
+  <section class="profile">
+    <div class="profile__container">
+        <img src="images/image-jeremy.png">
+        <div class="profile__details">
+          <p class="profile__label">Report for</p>
+          <h1 class="profile__name">Jeremy Robson</h1>
+      </div>
+    </div>
+
+    <div class="options">
+      <p class="daily" id="daily">Daily</p>
+      <p class="weekly" id="weekly">Weekly</p>
+      <p class="monthly" id="monthly">Monthly</p>
+    </div>
+  </section>
+
+  <section class="cards-container">
+
+    <section class="container work-container">
+      <img class="card__image work-image" src="/images/icon-work.svg" alt="">
+      <div class="card__container work__container">
+        <div class="card work" id="work">
+          <p class="card__type card__work">Work</p>
+          <p class="card__ellipsis"><img src="/images/icon-ellipsis.svg" alt=""></p>
+          <p class="card__hours" id="work-hours">32hrs</p>
+          <p class="card__total work-total" id="work-total">Last Week - 36hrs</p>
+        </div>
+      </div>
+    </section>
+    <section class="container play-container">
+      <img class="card__image play-image" src="/images/icon-play.svg" alt="">
+      <div class="card__container play__container">
+        <div class="card play" id="play">
+          <p class="card__type card__play">Play</p>
+          <p class="card__ellipsis"><img src="/images/icon-ellipsis.svg" alt=""></p>
+          <p class="card__hours" id="play-hours">32hrs</p>
+          <p class="card__total play-total" id="play-total">Last Week - 36hrs</p>
+        </div>
+      </div>
+    </section>
+    <section class="container study-container">
+      <img class="card__image study-image" src="/images/icon-study.svg" alt="">
+      <div class="card__container study__container">
+        <div class="card study" id="study">
+          <p class="card__type card__study">Study</p>
+          <p class="card__ellipsis"><img src="/images/icon-ellipsis.svg" alt=""></p>
+          <p class="card__hours" id="study-hours">32hrs</p>
+          <p class="card__total study-total" id="study-total">Last Week - 36hrs</p>
+        </div>
+      </div>
+    </section>
+    <section class="container exercise-container">
+      <img class="card__image exercise-image" src="/images/icon-exercise.svg" alt="">
+      <div class="card__container exercise__container">
+        <div class="card exercise" id="exercise">
+          <p class="card__type card__exercise">Exercise</p>
+          <p class="card__ellipsis"><img src="/images/icon-ellipsis.svg" alt=""></p>
+          <p class="card__hours" id="exercise-hours">32hrs</p>
+          <p class="card__total exercise-total" id="exercise-total">Last Week - 36hrs</p>
+        </div>
+      </div>
+    </section>
+     <section class="container social-container">
+      <img class="card__image social-image" src="/images/icon-social.svg" alt="">
+      <div class="card__container social__container">
+        <div class="card social" id="social">
+          <p class="card__type card__social">Social</p>
+          <p class="card__ellipsis"><img src="/images/icon-ellipsis.svg" alt=""></p>
+          <p class="card__hours" id="social-hours">32hrs</p>
+          <p class="card__total social-total" id="social-total">Last Week - 36hrs</p>
+        </div>
+      </div>
+    </section>
+    <section class="container selfcare-container">
+      <img class="card__image selfcare-image" src="/images/icon-self-care.svg" alt="">
+      <div class="card__container selfcare__container">
+        <div class="card selfcare" id="selfcare">
+          <p class="card__type card__selfcare">Self Care</p>
+          <p class="card__ellipsis"><img src="/images/icon-ellipsis.svg" alt=""></p>
+          <p class="card__hours" id="self-care-hours">32hrs</p>
+          <p class="card__total selfcare-total" id="self-care-total">Last Week - 36hrs</p>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+</main>
+  
+</body>
+</html>
